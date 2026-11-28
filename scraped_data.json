@@ -184784,5 +184784,30 @@
       "Repack Size": "610/823 MB"
     },
     "createdAt": 1795824000000
+  },
+  "animaly-bar-no-humanity/": {
+    "title": "Animaly Bar: NO HUMANITY!",
+    "image": "https://i6.imageban.ru/out/2026/11/28/bdd5e0b611fd614df60190643c5849bf.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/9f/ee/9feebb83-c159-42c6-84c3-02a4a6f2fde5.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/50/54/505454b2-4141-4fe8-87bc-afbfd94fc4d9.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/0e/5c/0e5c263b-a7b7-4223-b772-4ee7efa4ec86.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/89/57/8957c0f6-ff32-4903-9a1a-798cfb591460.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/0b/69/0b695622-299f-47bb-9175-e8b213e5df4f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/39/ab/39ab308c-fa44-4480-89f4-db9c2f8795be.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Action",
+        "Adventure",
+        "First-person",
+        "3D"
+      ],
+      "Company": "Domnaier",
+      "Languages": "RUS/ENG/MULTI21",
+      "Original Size": "2.6 GB",
+      "Repack Size": "1.7 GB"
+    },
+    "createdAt": 1795824000000
   }
 }
