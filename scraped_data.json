@@ -184809,5 +184809,56 @@
       "Repack Size": "1.7 GB"
     },
     "createdAt": 1795824000000
+  },
+  "wall-world-strategy/": {
+    "title": "Wall World Strategy – v1.0.0.278",
+    "image": "https://i7.imageban.ru/out/2026/11/28/dc9ed5a6ae78c08bfe55ec96b424809b.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/81/ce/81ce1d01-9dbe-4e49-8090-863d3ed8e4f4.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/3f/d0/3fd0c496-4e58-43e4-8957-4f94d265d7d1.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/be/c6/bec68656-ec96-4d19-a7a8-44965b895791.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/d3/6f/d36fea1a-3ac6-413f-93b4-84154e2e6b39.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/09/d1/09d19f0e-bdc9-4fb6-a0c7-7cd4abc6876e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/cf/57/cf5723eb-261b-42db-a479-b5fd0e9b22a5.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Managerial",
+        "Strategy",
+        "Side",
+        "Top-down",
+        "3D"
+      ],
+      "Company": "Alawar Entertainment",
+      "Languages": "RUS/ENG/MULTI11",
+      "Original Size": "1.9 GB",
+      "Repack Size": "1.2 GB"
+    },
+    "createdAt": 1795910400000
+  },
+  "appulse/": {
+    "title": "Appulse – v1.00.01",
+    "image": "https://i1.imageban.ru/out/2026/11/29/d114d29474c4d1f8f44f499ec378483f.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/99/7e/997e2435-104b-454d-b1e5-e21e99cac78c.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/25/51/2551fa3e-5311-474f-ae27-5f6c53ae71ce.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ac/7c/ac7cef9c-5c5a-4d90-a790-ae99297da31e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/70/75/7075b7bf-662a-4add-8754-42c84f291650.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ac/c6/acc64ace-5cd1-4ff7-9ae7-846c939934ec.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Arcade",
+        "Pinball",
+        "Shoot 'em up",
+        "Top-down",
+        "3D"
+      ],
+      "Companies": "Raw Fury Games, Le Rado",
+      "Languages": "RUS/ENG/MULTI10",
+      "Original Size": "1.1 GB",
+      "Repack Size": "660 MB"
+    },
+    "createdAt": 1795910400000
   }
 }
