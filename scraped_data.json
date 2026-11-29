@@ -184860,5 +184860,29 @@
       "Repack Size": "660 MB"
     },
     "createdAt": 1795910400000
+  },
+  "trakonius/": {
+    "title": "Trakonius – v0.40.2395 (v1.0 Release)",
+    "image": "https://i7.imageban.ru/out/2026/11/29/bf5240fff79d31260b89e3907269d848.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/30/ac/30acea31-0c5c-4b4e-b288-823b6bc9d5cf.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ac/51/ac51285b-c8ad-45a5-bfb0-f0425ae31c16.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/9e/48/9e48a0aa-593e-4b37-a003-5c769f0d1e47.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/6a/35/6a35c9f3-d9a0-48d2-9689-6eaa11054679.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ab/49/ab49d577-52f5-415d-95ed-14b57d689ddc.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/6b/62/6b6296e4-be26-4175-ac71-959e4e0391c2.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Arcade",
+        "Top-down",
+        "3D"
+      ],
+      "Companies": "Edvar Studio, Teneke Kafalar",
+      "Languages": "RUS/ENG/MULTI10",
+      "Original Size": "4.8 GB",
+      "Repack Size": "3 GB"
+    },
+    "createdAt": 1795910400000
   }
 }
