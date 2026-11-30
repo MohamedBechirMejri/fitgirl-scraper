@@ -184909,5 +184909,30 @@
       "Repack Size": "6.4/7.2 GB"
     },
     "createdAt": 1795996800000
+  },
+  "meowfactory/": {
+    "title": "MeowFactory + Bonus OST",
+    "image": "https://i5.imageban.ru/out/2026/11/30/a1730a34c6c840f6727055619003f3b2.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/e5/cd/e5cd4de4-7ba4-4c5c-ad2c-d24a0c117f82.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ff/de/ffde1ab6-5d2e-4e69-9816-bfd044bf7fd3.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/93/4c/934ca689-97d9-4384-9904-adb1a3bcc7e5.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/24/91/2491370f-5ebe-471e-bc19-aa4cfbfab8e8.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e9/1c/e91c4297-6035-408f-8c7e-247e3d6ebfb7.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/05/35/05351c4d-9760-4992-a755-57e33bca565b.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Managerial",
+        "Strategy",
+        "Top-down",
+        "3D"
+      ],
+      "Companies": "Smola Game Studio, Gamirror Games",
+      "Languages": "RUS/ENG/MULTI13",
+      "Original Size": "3.6 GB",
+      "Repack Size": "1.1 GB"
+    },
+    "createdAt": 1795996800000
   }
 }
