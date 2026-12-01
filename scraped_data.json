@@ -184934,5 +184934,59 @@
       "Repack Size": "1.1 GB"
     },
     "createdAt": 1795996800000
+  },
+  "the-boss-gangster-criminal-empire/": {
+    "title": "The Boss Gangster: Criminal Empire – v1.0.2",
+    "image": "https://i4.imageban.ru/out/2026/12/01/944e0640b48225c15078bbaef87b6128.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/a2/ad/a2ad2c82-bc42-4f99-a60d-d0130b5ea3df.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/9a/48/9a48206a-621a-41bf-a873-d74dc310f7c2.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/cf/7a/cf7a23ca-39b1-4c21-be53-314a06eb4a30.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/63/50/6350a717-bc87-4a11-8394-f8881f835661.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/31/ff/31fff4c1-fa16-4afa-9293-585b6f2d32eb.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e4/29/e429dc60-86bc-47f0-8408-f0aeb2ff23ac.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Action",
+        "Lifestyle",
+        "Managerial",
+        "Open world",
+        "First-person",
+        "Third-person",
+        "Top-down",
+        "3D"
+      ],
+      "Companies": "BEF Games, Tripwire Interactive",
+      "Languages": "RUS/ENG/MULTI14",
+      "Original Size": "1.7 GB",
+      "Repack Size": "1 GB"
+    },
+    "createdAt": 1796083200000
+  },
+  "astro-bot/": {
+    "title": "Astro Bot – v1.019.000 (Recompiled for PC v1.2.33)",
+    "image": "https://i8.imageban.ru/out/2026/12/01/21550c0ca9c12957708875de156f29d9.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/31/c3/31c3942f-7e89-4b50-bac4-3ebad87c0058.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/25/40/2540d323-fde8-4e6c-8318-3bedb58b2949.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/59/0f/590f4b58-5e15-4f61-9756-238076692478.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/d1/e3/d1e32f49-50ee-4761-9157-cde6b5be3f74.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/4a/7d/4a7dba47-c7dd-4505-9646-009dbe776332.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/0b/af/0baf14e4-3e07-4876-afde-a23fd913ee4d.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Arcade",
+        "Jump and run",
+        "Third-person",
+        "3D"
+      ],
+      "Companies": "Sony Computer Entertainment, Team Asobi",
+      "Languages": "RUS/ENG/MULTI28",
+      "Original Size": "149.5 GB",
+      "Repack Size": "26.3 GB"
+    },
+    "createdAt": 1796083200000
   }
 }
