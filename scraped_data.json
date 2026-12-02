@@ -184988,5 +184988,84 @@
       "Repack Size": "26.3 GB"
     },
     "createdAt": 1796083200000
+  },
+  "annihilated/": {
+    "title": "Annihilated + Bonus OST",
+    "image": "https://i4.imageban.ru/out/2026/12/01/a4febdb09ee848db3a47a3d149a833fb.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/3d/0b/3d0b5279-bcd9-480f-b074-699815bfaa94.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/c1/c2/c1c28ed8-887a-4b40-ae4c-55b3793b5f39.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e9/6a/e96a2dbe-474b-4ea3-aba5-2d8762af99e9.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/10/8b/108b0ca9-afbc-43e8-ba03-574d1361ce80.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/3e/63/3e634bd9-f0d5-4c7c-806f-d58932194089.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ab/44/ab448114-201f-4915-a5b7-becd2f74bb62.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "RPG",
+        "Deck-building",
+        "First-person",
+        "2D",
+        "Turn-based"
+      ],
+      "Companies": "Flashlight Games, Death Kumiai",
+      "Languages": "ENG/MULTI3",
+      "Original Size": "2.1 GB",
+      "Repack Size": "641/781 MB"
+    },
+    "createdAt": 1796083200000
+  },
+  "taeneras-offer/": {
+    "title": "Taenera’s Offer – v1.0.0.7",
+    "image": "https://i5.imageban.ru/out/2026/12/02/af1fa5f0b4b33a1fb6ccc3afe7e3970c.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/e3/5b/e35b03ce-f571-47b0-8aba-1d2c1dd0d2a5.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/4b/5e/4b5ee77f-bc66-40da-b4f7-a15433a44171.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/72/8c/728cd58a-cc2b-4357-9de2-34ee772e3035.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/55/43/5543c64e-99f1-4721-b04b-413b65fe87ad.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/60/b5/60b57f6e-61cc-4066-8089-a2dbb2b004f0.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/09/8b/098bcdd2-761f-4a85-8759-e462d84f7a40.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Action",
+        "Shooter",
+        "Side",
+        "3D"
+      ],
+      "Company": "Dex Games Studio",
+      "Languages": "RUS/ENG/MULTI13",
+      "Original Size": "1.4 GB",
+      "Repack Size": "835 MB"
+    },
+    "createdAt": 1796169600000
+  },
+  "warhammer-40000-dawn-of-war-4/": {
+    "title": "Warhammer 40,000: Dawn of War IV",
+    "image": "https://i3.imageban.ru/out/2026/12/02/513d1c7be13ea586752954ff30ad863b.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/85/96/85969006-af60-4dd1-b5a9-945f18b497a8.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/1a/7c/1a7c18a4-4838-418a-afd8-b9a5cad1b28d.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/28/93/28934c02-6f37-4e8f-ac8b-69677b9b027e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e3/56/e3561f87-7927-475a-8309-9e55bb0dbe8a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ef/67/ef67563a-f9db-4408-b5f6-8c604ae18fb6.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b0/0b/b00b32a5-77f4-408d-a7c6-da9c0855df2f.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Strategy",
+        "RTS",
+        "Warhammer 40",
+        "000",
+        "Isometric",
+        "3D",
+        "Real-time"
+      ],
+      "Companies": "Deep Silver, KING Art",
+      "Languages": "RUS/ENG/MULTI13",
+      "Original Size": "65.4 GB",
+      "Repack Size": "37 GB"
+    },
+    "createdAt": 1796169600000
   }
 }
