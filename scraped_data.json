@@ -185067,5 +185067,32 @@
       "Repack Size": "37 GB"
     },
     "createdAt": 1796169600000
+  },
+  "grand-theft-auto-6-xbox-recompile/": {
+    "title": "Grand Theft Auto VI – v1.0.2.1 Xbox Series Recompile + Americas Launcher",
+    "image": "https://i6.imageban.ru/out/2026/12/02/100bfca4e00e8b0092ec1df98ba4b66f.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/81/4f/814f662e-bcc0-4881-84b8-b0564fd113bf.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/1a/3a/1a3a1efb-ae11-49eb-a80a-b6ca86216a23.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ab/13/ab134f56-ba75-475b-810a-ea8d81d06ace.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/cb/62/cb62cdd9-d684-49f8-92cc-e5effa48d9da.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/8c/73/8c731b59-20cf-41a7-abcb-25d44b356135.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/56/1f/561fe275-8652-42f8-a1fe-6b57b337abec.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Action",
+        "Shooter",
+        "Driving",
+        "Open world",
+        "Third-person",
+        "3D"
+      ],
+      "Company": "Rockstar Games",
+      "Languages": "RUS/ENG/MULTI13",
+      "Original Size": "208.8 GB",
+      "Repack Size": "147.4 GB"
+    },
+    "createdAt": 1796256000000
   }
 }
