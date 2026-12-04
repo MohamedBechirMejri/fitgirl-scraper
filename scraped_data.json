@@ -185094,5 +185094,56 @@
       "Repack Size": "147.4 GB"
     },
     "createdAt": 1796256000000
+  },
+  "curse-of-resthaven/": {
+    "title": "Curse of Resthaven – v1.0.2354 + Bonus Content",
+    "image": "https://i6.imageban.ru/out/2026/12/03/48da97a8abf917ceec72f859271d6cee.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/a5/c6/a5c6051c-36b1-4b76-b506-8179357445af.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b9/3b/b93b9a52-4124-419c-b159-4264eb74e47a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e5/97/e597f946-1f4c-49c8-8ea1-d82967fbc215.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/1b/70/1b70cdd0-5ad9-4009-99e9-e449a5bd48ef.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/2e/b4/2eb42ea7-8552-4f39-a8d0-054b5a287dbb.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/c5/8d/c58d9dc3-8cdd-4440-9c60-a23408de0244.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Adventure",
+        "Side",
+        "2D",
+        "Horror"
+      ],
+      "Companies": "Digital Bandidos, Hilltop Studios",
+      "Language": "ENG",
+      "Original Size": "2.1 GB",
+      "Repack Size": "1.6/1.8 GB"
+    },
+    "createdAt": 1796256000000
+  },
+  "john-carpenters-toxic-commando/": {
+    "title": "John Carpenter’s Toxic Commando – Blood Edition, v4.0 + 3 DLCs",
+    "image": "https://i8.imageban.ru/out/2026/12/04/f0bd346a654733717ab7367c606b8047.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/e6/5f/e65f2037-a62c-4f13-94d7-0e07da65415e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ab/1d/ab1d102d-92d4-4b2a-9ab6-0b6cc2adf671.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/2f/30/2f3001f0-a123-402b-ae0e-8687bf879b88.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/70/ee/70ee2447-1e08-4b87-b9d1-9e952f444704.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/15/90/15900ea8-b171-4744-9c25-1ca508104433.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/0f/20/0f20687a-4b2b-46d4-9069-24200d7dc201.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Action",
+        "Shooter",
+        "First-person",
+        "3D",
+        "Zombies"
+      ],
+      "Companies": "Saber Interactive, Focus Entertainment",
+      "Languages": "RUS/ENG/MULTI16",
+      "Original Size": "58.3 GB",
+      "Repack Size": "44.6 GB"
+    },
+    "createdAt": 1796342400000
   }
 }
