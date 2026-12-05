@@ -17,13 +17,19 @@ const parsed = new Map<number, GamePost>();
 
 export type SearchMatch = "title" | "company";
 
-/** GET /games/releases.json?since=<ISO date>&limit= — releases and update notices, newest first. */
+/**
+ * GET /games/releases.json?since=<ISO date>&before=<ISO date>&limit= — releases and update
+ * notices, newest first. `before` pages back: pass the oldest publish date of the last answer.
+ */
 export async function gameReleasesJson(store: ArchiveStore, params: URLSearchParams): Promise<Response> {
   const since = readSince(params.get("since"));
   if (since === null) return json({ error: "since must be an ISO date" }, 400);
+  const beforeParam = params.get("before");
+  const before = beforeParam === null ? null : readDate(beforeParam);
+  if (beforeParam !== null && before === null) return json({ error: "before must be an ISO date" }, 400);
   const limit = clampInteger(params.get("limit"), 300, 1, RELEASES_MAX_LIMIT);
 
-  const posts = await Promise.all(store.gamePostsSince(since, limit).map(readGamePost));
+  const posts = await Promise.all(store.gamePostsSince(since, limit, before).map(readGamePost));
   return json({
     posts: posts.filter(post => post.kind !== "other").map(gamePostSummary),
   });
@@ -127,8 +133,16 @@ async function readGamePost(row: GamePostRow): Promise<GamePost> {
 
 /** An ISO date as the archive stores publish dates (UTC, "+00:00"); 30 days ago by default. */
 function readSince(value: string | null): string | null {
-  const time = value ? Date.parse(value) : Date.now() - RELEASES_DEFAULT_DAYS * 86_400_000;
-  if (!Number.isFinite(time)) return null;
+  return value ? readDate(value) : archiveDate(Date.now() - RELEASES_DEFAULT_DAYS * 86_400_000);
+}
+
+/** An ISO date as the archive stores publish dates (UTC, "+00:00"); null when unreadable. */
+function readDate(value: string): string | null {
+  const time = Date.parse(value);
+  return Number.isFinite(time) ? archiveDate(time) : null;
+}
+
+function archiveDate(time: number): string {
   return new Date(time).toISOString().replace(/\.\d{3}Z$/, "+00:00");
 }
 

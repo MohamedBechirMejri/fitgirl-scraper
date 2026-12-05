@@ -3,7 +3,7 @@ import { mkdtemp } from "fs/promises";
 import { tmpdir } from "os";
 import { join } from "path";
 import { openArchiveStore, type ArchiveStore } from "./archive-store";
-import { gameSearchJson } from "./game-routes";
+import { gameReleasesJson, gameSearchJson } from "./game-routes";
 import { emptyPageMetadata, type PageMetadata } from "./page-extract";
 
 // Every saved body carries the site menu and sidebar, so the body below names games that
@@ -84,5 +84,47 @@ describe("game search", () => {
     ]);
     expect(await search(store, "rebirth repack updated")).toEqual([]);
     store.close();
+  });
+});
+
+describe("game releases", () => {
+  async function names(store: ArchiveStore, params: Record<string, string>): Promise<string[]> {
+    const response = await gameReleasesJson(store, new URLSearchParams(params));
+    const body = (await response.json()) as { posts: { name: string }[] };
+    return body.posts.map(post => post.name);
+  }
+
+  test("pages back from the oldest publish date of the last answer", async () => {
+    // Parsed posts are kept by snapshot id across stores, so five older posts take the ids
+    // the search test's store used; the since below leaves them out.
+    const filler = [0, 1, 2, 3, 4].map(index => ({
+      slug: `filler-${index}`,
+      title: `Filler ${index}`,
+      metadata: { publishedAt: "1999-01-01T10:00:00+00:00" },
+    }));
+    const store = await storeWith([
+      ...filler,
+      ...["2026-09-04", "2026-09-03", "2026-09-02", "2026-09-01", "2016-07-06"].map((day, index) => ({
+        slug: `game-${index}`,
+        title: `Game ${index} - v1.0`,
+        metadata: { publishedAt: `${day}T10:00:00+00:00`, repackSize: "10 GB" },
+      })),
+    ]);
+
+    expect(await names(store, { since: "2000-01-01", limit: "2" })).toEqual(["Game 0", "Game 1"]);
+    expect(await names(store, { since: "2000-01-01", before: "2026-09-03T10:00:00+00:00", limit: "2" })).toEqual([
+      "Game 2",
+      "Game 3",
+    ]);
+    expect(await names(store, { since: "2000-01-01", before: "2026-09-01T10:00:00+00:00", limit: "2" })).toEqual([
+      "Game 4",
+    ]);
+    expect(await names(store, { since: "2000-01-01", before: "2016-07-06T10:00:00+00:00" })).toEqual([]);
+  });
+
+  test("refuses a before that is not a date", async () => {
+    const store = await storeWith([]);
+    const response = await gameReleasesJson(store, new URLSearchParams({ before: "yesterday-ish" }));
+    expect(response.status).toBe(400);
   });
 });

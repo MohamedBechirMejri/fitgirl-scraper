@@ -607,18 +607,20 @@ export class ArchiveStore {
   }
 
   /** Posts of every kind published at or after `since`, newest first. */
-  gamePostsSince(since: string, limit: number): GamePostRow[] {
+  /** Posts published from `since`, and before `before` when given, newest first. */
+  gamePostsSince(since: string, limit: number, before: string | null = null): GamePostRow[] {
     return this.db
-      .query<GamePostRow, [string, number]>(
+      .query<GamePostRow, [string, string | null, string | null, number]>(
         `select ${GAME_POST_COLUMNS}
         from pages
         join snapshots on snapshots.id = pages.latest_snapshot_id
         where json_extract(snapshots.metadata_json, '$.pageType') = 'post'
           and json_extract(snapshots.metadata_json, '$.publishedAt') >= ?
+          and (? is null or json_extract(snapshots.metadata_json, '$.publishedAt') < ?)
         order by json_extract(snapshots.metadata_json, '$.publishedAt') desc
         limit ?`
       )
-      .all(since, limit);
+      .all(since, before, before, limit);
   }
 
   getGamePost(url: string): GamePostRow | null {
