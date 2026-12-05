@@ -185145,5 +185145,31 @@
       "Repack Size": "44.6 GB"
     },
     "createdAt": 1796342400000
+  },
+  "winx-club-moonlight-quest/": {
+    "title": "Winx Club: Moonlight Quest – v1.0.2.16 + DLC",
+    "image": "https://i3.imageban.ru/out/2026/12/04/c7e7e623eb13f2235c8975257a172576.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/16/0f/160fdc74-938e-4bf3-b2eb-ed3437cee78a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/0e/cf/0ecf37df-ab6b-4dc9-a456-9aa129a1a5ea.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/de/69/de69a7fb-a90c-4294-99bb-f64991fa395c.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a5/5a/a55a4802-5af4-49e6-85c1-157f38740f0f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/83/55/835504e7-b20d-45f9-bf92-04f3e7cabea9.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/73/c9/73c98e0a-6640-4b18-85df-20d42ecb1cb6.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Action",
+        "Adventure",
+        "Open world",
+        "Third-person",
+        "3D"
+      ],
+      "Company": "Balio Studio",
+      "Languages": "RUS/ENG/MULTI26",
+      "Original Size": "3.2 GB",
+      "Repack Size": "2.2 GB"
+    },
+    "createdAt": 1796428800000
   }
 }
