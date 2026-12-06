@@ -185245,5 +185245,31 @@
       "Repack Size": "from 13.1 GB [Selective Download]"
     },
     "createdAt": 1796515200000
+  },
+  "dragon-quest-monsters-the-withered-world/": {
+    "title": "DRAGON QUEST MONSTERS: The Withered World – Digital Deluxe Edition, v1.0.1.0 + 19 DLCs",
+    "image": "https://i4.imageban.ru/out/2026/12/06/9846e5e75da6593f312d3cbf9e6ceb92.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/68/18/68188810-f64c-4269-a853-de6e32425165.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/4b/5a/4b5a5fb9-4bf1-4b0a-a5ea-0d7d0adffa99.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/2e/a2/2ea2884e-4502-4776-8f20-3713e945fb16.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/c3/75/c375a874-9f33-4e9a-80af-85def5b56a2b.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/27/0e/270e07b3-7319-4dc9-9055-67b563719b24.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/24/f1/24f1cc53-7bc4-443d-96d0-b72a42bc99a0.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Digital pets",
+        "RPG",
+        "Third-person",
+        "3D",
+        "Turn-based"
+      ],
+      "Companies": "Square Enix, Tose Software",
+      "Languages": "ENG/MULTI9",
+      "Original Size": "34.7 GB",
+      "Repack Size": "20.6 GB"
+    },
+    "createdAt": 1796515200000
   }
 }
