@@ -185195,5 +185195,55 @@
       "Repack Size": "1.6/2 GB"
     },
     "createdAt": 1796428800000
+  },
+  "rayman-legends-retold/": {
+    "title": "Rayman Legends Retold + CrackFix + SaveFix",
+    "image": "https://i129.fastpic.org/big/2026/1205/3b/4a1abec1bf8e1adc4706905cd9c9b73b.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/91/81/91814bb9-c2d1-4eea-bfba-2f04fec66848.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/7f/f2/7ff20229-6ded-4a8c-950c-670f4d0d0a5f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/6f/2b/6f2b2d8f-fd74-4b30-8722-fa7033ce7b54.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a8/50/a850b569-318a-4872-9764-ea637f9782c5.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/2f/d4/2fd4ce00-0e0e-4d07-bf3d-da6bfc7426b8.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/3b/38/3b38845a-35ef-49ff-bad2-6afe56d254df.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Arcade",
+        "Jump and run",
+        "Side",
+        "3D"
+      ],
+      "Companies": "Ubisoft Entertainment, Ubisoft Milan, Ubisoft Montpellier",
+      "Languages": "RUS/ENG/MULTI12",
+      "Original Size": "29.1 GB",
+      "Repack Size": "14.3 GB"
+    },
+    "createdAt": 1796515200000
+  },
+  "edge-of-memories/": {
+    "title": "Edge of Memories: Deluxe Edition + 5 DLCs/Bonuses",
+    "image": "https://i5.imageban.ru/out/2026/12/06/b56a4b098068ffbe52d9704020066349.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/de/37/de37ec52-5b43-4ca2-b5f7-f1c9fbab43d6.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/fd/03/fd03ffde-a1bd-4ed6-be32-42889dfca2d1.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e8/eb/e8ebdd64-5965-45d4-8a6b-e66f7cc3c498.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/1a/eb/1aebb782-f589-4aea-9d77-74e4a2842951.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/3b/91/3b91b3df-336e-40f2-ae07-bb8c40e8c357.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/8f/29/8f29bed4-cdb2-4b62-81f2-3fbc5b745a40.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "RPG",
+        "Action RPG",
+        "Third-person",
+        "3D"
+      ],
+      "Companies": "Midgar Studio, Nacon",
+      "Languages": "RUS/ENG/MULTI11",
+      "Original Size": "25.7 GB",
+      "Repack Size": "from 13.1 GB [Selective Download]"
+    },
+    "createdAt": 1796515200000
   }
 }
