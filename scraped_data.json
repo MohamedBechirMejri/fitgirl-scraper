@@ -185349,5 +185349,56 @@
       "Repack Size": "4.7 GB"
     },
     "createdAt": 1796601600000
+  },
+  "horses-of-hoofprint-bay/": {
+    "title": "Horses of Hoofprint Bay – v1.0.1",
+    "image": "https://i7.imageban.ru/out/2026/12/07/c136f333a68080747fe3bb13ce23a629.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/4f/bf/4fbfc922-a723-4b3d-9170-3c9ab58226cd.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/7e/9b/7e9b3787-a3eb-42e3-b460-22c43461049d.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/56/bb/56bb5490-7f3d-4dbd-907b-6f003f32cdf8.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/1a/a3/1aa3bb04-82b0-49bf-ab80-a39c8a298971.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/57/88/57880657-225a-47f0-a882-3f0ab7a8378e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/d3/3a/d33af8c7-63bc-4ae5-972f-44b49aa0109e.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Lifestyle",
+        "Managerial",
+        "Side",
+        "Top-down",
+        "2D"
+      ],
+      "Companies": "FinPlay, Thogli Studios, The Mane Quest",
+      "Languages": "RUS/ENG/MULTI24",
+      "Original Size": "3.3 GB",
+      "Repack Size": "438 MB"
+    },
+    "createdAt": 1796601600000
+  },
+  "warlords-4-heroes-of-etheria-remastered/": {
+    "title": "Warlords IV: Heroes of Etheria (Remastered) – v1.0.6",
+    "image": "https://i8.imageban.ru/out/2026/12/07/f4e5cc6ccc453c93fcfa306c17587c3a.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/4c/fc/4cfcab4e-f26d-406a-bab3-8909dd5d3628.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/56/9d/569dc7a7-4449-4889-80ae-7a0099d0d355.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/cd/cc/cdcc3766-6de0-4c12-87b6-735c89fd8b59.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/6b/38/6b382e0f-a7ba-40a6-b921-5f00833ae03e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/8d/43/8d431fe7-0d0a-42d8-a3f1-f4bead4333b4.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/30/60/306090f5-6b40-4fdc-9509-4b02912e9dd6.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Strategy",
+        "Isometric",
+        "2D",
+        "Turn-based"
+      ],
+      "Companies": "SNEG, Infinite Interactive",
+      "Languages": "RUS/ENG/MULTI6",
+      "Original Size": "731 MB",
+      "Repack Size": "437 MB"
+    },
+    "createdAt": 1796688000000
   }
 }
