@@ -185271,5 +185271,83 @@
       "Repack Size": "20.6 GB"
     },
     "createdAt": 1796515200000
+  },
+  "flashpoint-campaigns-cold-war/": {
+    "title": "Flashpoint Campaigns: Cold War – v3.1.0.10962s + DLC",
+    "image": "https://i6.imageban.ru/out/2026/12/06/1f173a91edfe8220562c78ecb4101c7c.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/eb/c2/ebc26da6-0fdf-445b-bda9-639758057f08.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/99/c2/99c2ceb5-447a-4d44-8c12-a670f3e60c42.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/57/fc/57fc112b-48ce-42f0-8fe4-79f02818461e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/38/e3/38e36748-cd21-4d3c-9226-4535404d951f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/1c/2b/1c2b72f8-371e-41c0-9b7a-f96d945d62fb.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ad/f8/adf8f850-1471-4d15-88b0-5a2cbb536734.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Strategy",
+        "Wargame",
+        "Cold War",
+        "Top-down",
+        "2D",
+        "Alternative history",
+        "Turn-based"
+      ],
+      "Companies": "On Target Simulations, Matrix Games",
+      "Language": "ENG",
+      "Original Size": "1.5 GB",
+      "Repack Size": "671 MB"
+    },
+    "createdAt": 1796515200000
+  },
+  "poop-killer-the-golden-fart/": {
+    "title": "Poop Killer: The Golden Fart – Deluxe Edition + Bonus OST",
+    "image": "https://i4.imageban.ru/out/2026/12/07/e44c849b82b77c8da25f055396e2db4a.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/33/61/3361ee47-cd89-492a-a6e1-68b4ab696265.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/65/2c/652c0b67-e965-4316-a2bd-1376763aff44.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ab/33/ab33a063-8b72-4d97-9995-10b4adbbd020.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/32/1d/321dc4f9-9071-4e11-85d4-d358dee8c282.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/92/74/927473b0-ec01-4d8a-8f94-0ebcd96be004.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/3a/d6/3ad6d402-2dac-4641-b63f-cd048dd993a7.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Exploration",
+        "First-person",
+        "3D",
+        "Horror"
+      ],
+      "Company": "616 Games",
+      "Languages": "ENG/MULTI5",
+      "Original Size": "7 GB",
+      "Repack Size": "3.9 GB"
+    },
+    "createdAt": 1796601600000
+  },
+  "thief-the-dark-project-remastered/": {
+    "title": "Thief: The Dark Project Remastered",
+    "image": "https://i4.imageban.ru/out/2026/12/07/c7bfd70504aea9f765e97d8c6f8b310d.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/11/a4/11a44377-0a6c-40c7-ae86-c90363582e53.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/dc/25/dc25f240-713a-4eca-bd28-cd8fcd4b272c.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/c2/5c/c25c2397-d3c5-43b6-9dbc-a77aaa381900.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/3d/57/3d572cb7-6633-42e2-9418-b55e7332208a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/73/88/738885f8-3088-43c2-b9c1-ce5764bb7c39.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/27/07/2707cd77-de07-4b9c-91f7-0ba0424086ff.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Action",
+        "Stealth",
+        "First-person",
+        "3D"
+      ],
+      "Companies": "Atari, Nightdive Studios",
+      "Languages": "ENG/MULTI9",
+      "Original Size": "6.5 GB",
+      "Repack Size": "4.7 GB"
+    },
+    "createdAt": 1796601600000
   }
 }
