@@ -185426,5 +185426,30 @@
       "Repack Size": "59.7 GB"
     },
     "createdAt": 1796688000000
+  },
+  "aeterna-lucis/": {
+    "title": "Aeterna Lucis – v1.25.0",
+    "image": "https://i4.imageban.ru/out/2026/12/08/9dad3aed93868db21c26dd75c6d7102d.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/e0/9f/e09f3f01-321b-40b3-b010-8557f881a64a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e2/6c/e26c7b57-d910-4453-9235-49463cc096e7.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/fb/d1/fbd12d27-d77e-4b7c-8d5a-8ee70fd24220.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b6/9e/b69ecca8-96b4-44ff-b783-b1e63068e2d4.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/93/34/93342b70-2e81-48a9-b07a-ca8a81c8905c.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/8a/ad/8aad1030-c5f6-4f4f-bfa4-d9c81354282e.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Arcade",
+        "Jump and run",
+        "Side",
+        "2D"
+      ],
+      "Company": "Aeternum Game Studios",
+      "Languages": "RUS/ENG/MULTI11",
+      "Original Size": "4.2 GB",
+      "Repack Size": "3.8 GB"
+    },
+    "createdAt": 1796688000000
   }
 }
