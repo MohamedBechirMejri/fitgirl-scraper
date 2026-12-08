@@ -185400,5 +185400,31 @@
       "Repack Size": "437 MB"
     },
     "createdAt": 1796688000000
+  },
+  "attack-on-titan-3/": {
+    "title": "Attack on Titan 3 / A.O.T. 3 – v01.02.00 + 6 DLCs",
+    "image": "https://i4.imageban.ru/out/2026/12/08/1bdafcf4b8d6f33325757122225ea23d.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/1d/60/1d60c95a-0bc5-4d28-8287-39968da6b355.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a1/be/a1bee6fa-33ed-4ae5-975e-c0e295d8e5b7.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/9d/29/9d2985c4-f210-4c3e-8e69-b2b35f513b48.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/0b/20/0b201373-d52f-4ac8-895b-c6d3f1a1edac.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b3/03/b3035a03-5ad1-4851-91db-97eb2ead861e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/f3/3f/f33f3f65-a334-4312-964b-aa0f3b1aca47.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Action",
+        "Slasher",
+        "Third-person",
+        "3D",
+        "Japanese"
+      ],
+      "Companies": "Omega Force, Koei Tecmo Games",
+      "Languages": "ENG/MULTI9",
+      "Original Size": "94.2 GB",
+      "Repack Size": "59.7 GB"
+    },
+    "createdAt": 1796688000000
   }
 }
