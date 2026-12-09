@@ -185451,5 +185451,57 @@
       "Repack Size": "3.8 GB"
     },
     "createdAt": 1796688000000
+  },
+  "aksun/": {
+    "title": "Aksun",
+    "image": "https://i5.imageban.ru/out/2026/12/09/0fa7c6f848bc8c2af3db3004dce385c2.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/36/e9/36e9474a-5ab0-4bc3-b986-59789bb5ef09.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/41/ad/41ad0c45-8ed8-4be6-b899-2ab0a6c8dfb9.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/03/6e/036e2927-39d1-4832-86d0-03f24e036144.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/6b/36/6b36e910-e52a-450f-8f0e-73b1d83deec4.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/43/c0/43c056c9-7537-480f-a786-9275ca5246b3.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/f3/e5/f3e58f69-c2e3-404d-bd2e-98435e3c1a10.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Action",
+        "Slasher",
+        "Top-down",
+        "3D"
+      ],
+      "Company": "Wayway",
+      "Languages": "RUS/ENG/MULTI14",
+      "Original Size": "1.5 GB",
+      "Repack Size": "1 GB"
+    },
+    "createdAt": 1796774400000
+  },
+  "autobahn-police-simulator-4/": {
+    "title": "Autobahn Police Simulator 4: International Edition – v1.0.3.14544 + 7 DLCs",
+    "image": "https://i4.imageban.ru/out/2026/12/09/a8a966e993a8f69d9cc1eb03af7dba50.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/22/81/2281dd9c-a7ad-43b1-b7e6-2ea5bf64ba31.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b4/a0/b4a09dcc-ac01-4a7f-a854-5c70926dc3d9.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/00/b7/00b750cb-8907-4181-b70d-a67d05dbb87b.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/2e/16/2e16beab-57ee-46aa-9143-9423bfeed929.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/f7/75/f775b29f-0b31-4e42-96f3-11e36f99d613.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e8/f6/e8f64963-fde7-485d-992e-0d002f158877.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Driving",
+        "Lifestyle",
+        "Open world",
+        "Third-person",
+        "3D",
+        "Cars"
+      ],
+      "Companies": "Aerosoft, Z-Software",
+      "Languages": "ENG/MULTI8",
+      "Original Size": "29 GB",
+      "Repack Size": "18.9 GB"
+    },
+    "createdAt": 1796774400000
   }
 }
