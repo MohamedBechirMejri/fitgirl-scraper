@@ -185503,5 +185503,57 @@
       "Repack Size": "18.9 GB"
     },
     "createdAt": 1796774400000
+  },
+  "theos-cities-of-myth/": {
+    "title": "Theos: Cities Of Myth – v0.2.7296",
+    "image": "https://i3.imageban.ru/out/2026/12/09/ff6f114c1836106bea4f2fd092a7f625.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/27/81/2781cfac-1b7f-47a0-a6b3-f0c030dbcdc8.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a8/ee/a8eeef47-7293-4bd8-aee8-b5703a002df2.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b7/6a/b76a410d-fd87-4918-a761-291e8761d35b.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/69/29/69294693-b91b-4cac-baf8-71d0f21cd93e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ea/84/ea84c0e4-0dcc-473d-aa0a-35a0c951f814.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/d4/84/d484fbfe-abcd-43b1-825f-159201c79572.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Managerial",
+        "Strategy",
+        "Isometric",
+        "2D",
+        "Alternative history",
+        "Real-time"
+      ],
+      "Companies": "DotEmu, Triskell Interactive",
+      "Languages": "RUS/ENG/MULTI9",
+      "Original Size": "6.3 GB",
+      "Repack Size": "1.7 GB"
+    },
+    "createdAt": 1796774400000
+  },
+  "the-journey-home/": {
+    "title": "The Journey Home",
+    "image": "https://i6.imageban.ru/out/2026/12/09/a5400a77cc21c35f10e1dab0725e77d9.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/bd/02/bd02712e-0765-4c62-9870-fef0964b9057.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/1f/8b/1f8b1954-62e7-43a5-89fc-f61928a5b882.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a6/04/a604e1f3-2408-4fb5-bcbb-f389810d7e87.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/c0/3b/c03b4edf-1d40-449b-92ba-8704699154b9.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/cc/7e/cc7efb5c-4268-4953-a1a8-ef85c6d36f43.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/39/e9/39e96e0f-dc1b-4def-a77b-c99134b2bbad.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Arcade",
+        "Jump and run",
+        "Side",
+        "3D"
+      ],
+      "Company": "Joey’s Entertainment",
+      "Languages": "RUS/ENG/MULTI9",
+      "Original Size": "5.7 GB",
+      "Repack Size": "3.5 GB"
+    },
+    "createdAt": 1796774400000
   }
 }
