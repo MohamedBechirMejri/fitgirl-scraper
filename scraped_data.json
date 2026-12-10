@@ -185555,5 +185555,33 @@
       "Repack Size": "3.5 GB"
     },
     "createdAt": 1796774400000
+  },
+  "guns-of-eschaton/": {
+    "title": "Guns of Eschaton: Pay to Lose Edition – v108142 + DLC",
+    "image": "https://i6.imageban.ru/out/2026/12/10/ee7c4885a9ba46043344e61c1c81f34d.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/a7/a8/a7a8e7ac-640f-4535-95a8-cb2bc4140cd6.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/9a/92/9a92f4ed-c5db-44ec-8bf2-c1e649cd8aa0.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/7e/81/7e812368-7b8d-4fa5-b7bb-e93a2e87c63a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/41/1a/411a164c-a876-4a31-a75d-df0ed3e8f4d8.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/6b/e6/6be6afda-50b1-4b2a-9bbf-0c6b03bf1c13.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/de/90/de904968-12f6-43bf-8355-e05a4cc570cd.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Action",
+        "Shooter",
+        "RPG",
+        "Action RPG",
+        "First-person",
+        "3D",
+        "Western"
+      ],
+      "Companies": "Eschatology Entertainment, 4Divinity",
+      "Languages": "RUS/ENG/MULTI16",
+      "Original Size": "38.3 GB",
+      "Repack Size": "29.3 GB"
+    },
+    "createdAt": 1796860800000
   }
 }
