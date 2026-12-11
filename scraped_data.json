@@ -185583,5 +185583,60 @@
       "Repack Size": "29.3 GB"
     },
     "createdAt": 1796860800000
+  },
+  "professor-layton-and-the-new-world-of-steam/": {
+    "title": "Professor Layton and the New World of Steam",
+    "image": "https://i7.imageban.ru/out/2026/12/10/44b774ab150130f381df5a379ef460c4.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/5f/28/5f28cdc1-25ce-4360-a2b1-979070928246.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e6/c5/e6c5a1e1-9611-48e8-9af3-dba3d191e750.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/44/3e/443e1b4b-c1ab-47a9-9515-ea9f4b9d44f7.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/82/8c/828c1753-43f0-41bf-bfb3-f255f427588c.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/55/ed/55ed6386-72fa-467b-9e65-eeeba907ac2c.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/3b/fd/3bfd135b-ba63-4f26-ac81-46b052bdefe5.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Adventure",
+        "Logic",
+        "Puzzle",
+        "Side",
+        "3D",
+        "Detective fiction",
+        "Steampunk",
+        "Japanese"
+      ],
+      "Company": "Level-5",
+      "Languages": "ENG/MULTI9",
+      "Original Size": "15.7 GB",
+      "Repack Size": "10.6 GB"
+    },
+    "createdAt": 1796860800000
+  },
+  "dont-fret/": {
+    "title": "Don’t Fret – v6255",
+    "image": "https://i8.imageban.ru/out/2026/12/11/9913a7732cc7628625c2773fa13b29dd.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/b4/ec/b4ecc2ee-eea5-49e7-a39c-45928331d72f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/90/fc/90fc714b-f387-474d-b5ee-6f368bec219c.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/5d/99/5d990536-53b7-452f-be49-6f1abffbb167.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ca/e5/cae59787-3f92-486e-b3b5-a4aaf303351a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/fd/86/fd86d7dd-0082-4a39-bb9b-cfc69376d8ae.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b6/c3/b6c361b3-8aa7-4952-9e26-68329a459a27.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Adventure",
+        "Survival",
+        "First-person",
+        "3D",
+        "Horror"
+      ],
+      "Companies": "Scary Kid Studios, Behaviour Interactive, Digital Pajamas",
+      "Languages": "RUS/ENG/MULTI9",
+      "Original Size": "12.4 GB",
+      "Repack Size": "9.9 GB"
+    },
+    "createdAt": 1796947200000
   }
 }
