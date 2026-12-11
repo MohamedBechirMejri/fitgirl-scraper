@@ -185638,5 +185638,30 @@
       "Repack Size": "9.9 GB"
     },
     "createdAt": 1796947200000
+  },
+  "goldilock-one-the-mists-of-jakaira/": {
+    "title": "Goldilock One: The Mists of Jakaira – v0.0.90.2",
+    "image": "https://i5.imageban.ru/out/2026/12/11/c02326a4da991cbcdd83b893551c96ad.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/52/b3/52b34b7f-beaf-4d22-b672-614fcd84f850.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/f4/9e/f49edcc1-eedb-44f4-9bd4-983197a1cadb.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/0a/0c/0a0cb801-46d3-4883-9b19-e1932676fdf0.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b7/57/b7573d6b-4869-4b58-9489-6ed9fd234c8f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/25/e4/25e4e8c3-2d87-4773-85ee-bce4f48623f7.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a0/d4/a0d40fce-b3d2-4d73-b61c-5c6efd93fd39.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "RPG",
+        "Action RPG",
+        "Third-person",
+        "3D"
+      ],
+      "Company": "Shed of Ideas",
+      "Languages": "RUS/ENG/MULTI16",
+      "Original Size": "9.8 GB",
+      "Repack Size": "6.6 GB"
+    },
+    "createdAt": 1797033600000
   }
 }
