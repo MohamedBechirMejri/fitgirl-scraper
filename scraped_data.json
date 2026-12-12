@@ -185663,5 +185663,30 @@
       "Repack Size": "6.6 GB"
     },
     "createdAt": 1797033600000
+  },
+  "waltz-and-jam/": {
+    "title": "Waltz and Jam – v1.0.0.r59808",
+    "image": "https://i7.imageban.ru/out/2026/12/12/3b6666547d3c1280ca913de3187470e3.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/c0/61/c061266f-ec6a-40cc-b0fa-1152ed3b2cf8.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e9/07/e9078c71-22f5-4bd7-abbe-0a424382b760.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/74/fe/74fea397-4742-43cb-8aa4-8e18d6c59fd1.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/58/3a/583a3000-acff-4aa9-bb41-f5da0a0be315.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b5/8b/b58b8da7-a173-4be5-9544-79ac2b39b513.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/dd/d8/ddd8258a-74b9-4553-9ecd-ec5091c9c6e6.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Arcade",
+        "Platform adventure",
+        "Top-down",
+        "3D"
+      ],
+      "Companies": "Krafton Game Union, Flyway Games",
+      "Languages": "RUS/ENG/MULTI11",
+      "Original Size": "3.9 GB",
+      "Repack Size": "2.1 GB"
+    },
+    "createdAt": 1797033600000
   }
 }
