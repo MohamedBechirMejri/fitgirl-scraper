@@ -185688,5 +185688,81 @@
       "Repack Size": "2.1 GB"
     },
     "createdAt": 1797033600000
+  },
+  "death-at-fleming-manor/": {
+    "title": "Death at Fleming Manor",
+    "image": "https://i7.imageban.ru/out/2026/12/12/3a109149d1c242d375244ca570932495.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/99/e0/99e09237-844b-4a4b-8760-211202c30826.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b7/8c/b78c98bc-d240-4830-8030-f62cd190c81b.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/cd/e5/cde5801d-70ce-44d3-b1ba-f7249122963e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/0e/88/0e88645c-84a2-43d5-a6f3-bab007d3ba07.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/05/c6/05c6ac0b-2b66-474e-be0b-70641fb22d41.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/92/16/921602c5-54a8-4a1d-af17-533c2722ec04.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Adventure",
+        "First-person",
+        "Side",
+        "2D",
+        "Detective fiction"
+      ],
+      "Company": "Superthumb",
+      "Languages": "ENG/MULTI5",
+      "Original Size": "1.1 GB",
+      "Repack Size": "420 MB"
+    },
+    "createdAt": 1797033600000
+  },
+  "theatre-of-war-rearmed/": {
+    "title": "Theatre of War: Rearmed – v1.0.79",
+    "image": "https://i1.imageban.ru/out/2026/12/12/50a7926017fb5711b2abf19f3c1fdaca.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/aa/90/aa904612-d296-4999-bcf9-426e5771d983.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/2b/8c/2b8cb8d2-1310-4fe0-9c8e-e2dbcbf085f3.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/07/f3/07f37893-5aa3-4440-ba89-f3c48a2914fe.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/8d/61/8d610f70-e6d5-4965-838d-dfa478508659.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/24/9f/249fa68c-741c-43cd-8a34-fb83dccd48a5.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Strategy",
+        "Wargame",
+        "World War II",
+        "3D",
+        "Real-time"
+      ],
+      "Company": "Fulqrum Publishing",
+      "Languages": "RUS/ENG/MULTI11",
+      "Original Size": "9.3 GB",
+      "Repack Size": "4.7 GB"
+    },
+    "createdAt": 1797033600000
+  },
+  "varthos-heir-to-the-throne/": {
+    "title": "Varthos: Heir to the Throne – Complete Bundle, v1.0.3 + Bonus DLC",
+    "image": "https://i5.imageban.ru/out/2026/12/13/2d403cee8aab342511fa309cb7c31abf.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/a5/89/a589b26d-cbc6-4b48-a925-92534108ce58.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/91/95/9195ee4c-58b8-4e2b-9404-06f6b322447f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a8/54/a854ffb8-15ab-4aca-9086-bb80adb9178b.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/38/5c/385cb3ff-3a9c-45be-9313-f53468ed03f2.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/42/49/4249bd9b-6f7b-4563-b277-3f0b0387968f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/82/39/823965ec-45e4-445b-a99e-d3e9211e5d29.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Action",
+        "RPG",
+        "3D",
+        "Fantasy"
+      ],
+      "Companies": "Three River Games, Nightshift Game Development",
+      "Languages": "RUS/ENG/MULTI20",
+      "Original Size": "8.8 GB",
+      "Repack Size": "6 GB"
+    },
+    "createdAt": 1797120000000
   }
 }
