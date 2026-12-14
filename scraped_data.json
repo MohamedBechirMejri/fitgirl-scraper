@@ -185815,5 +185815,30 @@
       "Repack Size": "1.2/1.3 GB"
     },
     "createdAt": 1797120000000
+  },
+  "pubes/": {
+    "title": "Pubes – v1.0.8",
+    "image": "https://i6.imageban.ru/out/2026/12/14/2e0371c2873d96be682013361ae885df.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/10/20/1020aa7f-2085-4051-bccc-160f4dd359f5.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/db/e2/dbe2e3c4-df32-4caa-9849-b75ffd16810a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/4d/86/4d86fd46-591f-4a4a-a072-a4f128f778b5.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/df/7e/df7e6b36-b9dd-4153-b10f-0aea8f37d998.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/72/a1/72a1033d-21e9-4f1c-8a18-aa145e9b6db5.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/49/9c/499ce066-39d2-492c-841a-ebcfcb18b257.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Arcade",
+        "Physics-based",
+        "Third-person",
+        "3D"
+      ],
+      "Company": "Enjinia",
+      "Languages": "RUS/ENG/MULTI13",
+      "Original Size": "2.4 GB",
+      "Repack Size": "720 MB"
+    },
+    "createdAt": 1797206400000
   }
 }
