@@ -185840,5 +185840,55 @@
       "Repack Size": "720 MB"
     },
     "createdAt": 1797206400000
+  },
+  "crymelight/": {
+    "title": "CRYMELIGHT + 3 DLCs",
+    "image": "https://i6.imageban.ru/out/2026/12/14/428e9d31b773cf646f37aeafe10089f3.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/fb/52/fb5276a7-288a-4fc5-af84-4ff23a18521a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/14/9e/149e7a42-6392-4308-86d0-2d60a520aa78.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/24/cc/24cceb8a-49da-4893-91e7-e9a551219c51.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/18/d8/18d8a3b1-a99d-405d-9627-8ef3ec8fdb13.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/17/8d/178df494-21a6-4cb4-b27d-48cfab0fd0e6.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/34/77/34771920-e569-4195-9c8a-f8f093e9510b.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Action",
+        "Top-down",
+        "2D",
+        "Japanese"
+      ],
+      "Companies": "Winning Entertainment Group, FuRyu",
+      "Languages": "ENG/MULTI5",
+      "Original Size": "4.8 GB",
+      "Repack Size": "2.4/3.3 GB"
+    },
+    "createdAt": 1797292800000
+  },
+  "4am/": {
+    "title": "4:AM",
+    "image": "https://i1.imageban.ru/out/2026/12/15/494c82c8280b26a76113e8be2603d71a.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/14/d4/14d4ddaf-d8d3-4952-af03-05c9a8e9fba9.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/4e/2d/4e2d493b-cfbf-47e2-85dd-1158f0b4f385.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/64/38/643845cc-ad2c-4a60-8386-9f424be8260e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/c8/b9/c8b9865c-b9e8-45c2-9e8a-807bce6607c6.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/cb/59/cb5921f8-adcc-47ba-ab63-36497188084e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b4/ca/b4ca34a3-135d-48da-a73f-0eba9ec17a8d.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Arcade",
+        "Platform adventure",
+        "Side",
+        "3D"
+      ],
+      "Company": "Dark Zone Studios",
+      "Languages": "RUS/ENG/MULTI14",
+      "Original Size": "7.9 GB",
+      "Repack Size": "5.4 GB"
+    },
+    "createdAt": 1797292800000
   }
 }
