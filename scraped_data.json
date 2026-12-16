@@ -185890,5 +185890,54 @@
       "Repack Size": "5.4 GB"
     },
     "createdAt": 1797292800000
+  },
+  "terralysia/": {
+    "title": "Terralysia – v1.0.0.2523",
+    "image": "https://i1.imageban.ru/out/2026/12/15/976c7479db5227befff97595ccf58137.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/19/83/19832492-cd48-4f81-b68c-fa8033da5322.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/96/f2/96f2d4a7-094f-4185-ae70-1ad516dba9da.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/68/07/68076b84-8b72-4ac9-993f-aad6c579d4a9.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/94/9b/949b9387-bbe5-418d-b445-541344a9d0d5.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/cd/b8/cdb803fa-c2ac-4ccf-be82-76a6c62c1cd4.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/69/75/697521cd-876f-409f-809f-ca65506b9fdc.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Action",
+        "Third-person",
+        "3D",
+        "Fantasy"
+      ],
+      "Company": "Tiny Game Dev",
+      "Languages": "RUS/ENG/MULTI11",
+      "Original Size": "2.4 GB",
+      "Repack Size": "1.3 GB"
+    },
+    "createdAt": 1797292800000
+  },
+  "night-machine/": {
+    "title": "Night Machine + Bonus OST",
+    "image": "https://i2.imageban.ru/out/2026/12/16/efc9078a61805aed5943a0b5c394eee2.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/bc/c2/bcc2e703-2f22-45b3-ada3-a30ad56b9bc3.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ba/a7/baa7d1fa-c5c8-434e-9f75-ec0a2ec63f07.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/1d/83/1d83f6b9-2b60-4623-9a02-746f29da057c.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/f1/56/f156fbe2-696b-4a96-a3b6-5615188fd20c.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/36/cb/36cbb991-ad31-4675-91e9-56a545705b42.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/69/35/6935ce1c-b7f2-4731-be1a-5b83bbda2b71.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Arcade",
+        "Deck-building",
+        "First-person"
+      ],
+      "Companies": "Caketown Interactive, Cooler Game Studios",
+      "Language": "ENG",
+      "Original Size": "3.3 GB",
+      "Repack Size": "1.7 GB"
+    },
+    "createdAt": 1797379200000
   }
 }
