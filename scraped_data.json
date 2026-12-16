@@ -185939,5 +185939,79 @@
       "Repack Size": "1.7 GB"
     },
     "createdAt": 1797379200000
+  },
+  "sombras-negative-frames/": {
+    "title": "SOMBRAS: negative frames – v1.0.0.6",
+    "image": "https://i5.imageban.ru/out/2026/12/16/b5bb57499a84efebf83a807471aaa82a.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/92/7c/927c1d4f-df15-47b5-81cf-74014ed2560d.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/fb/9f/fb9feb1d-d806-4f0b-82af-1491f37883de.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a3/4b/a34b5e4a-2039-4163-bce5-03da41591c2f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/85/92/85929da9-fc0f-43cf-ac0b-c200e1c357f0.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ae/f7/aef72c4c-b459-4b45-81c5-4bc5e77b44b8.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/f3/54/f354d796-848d-46f4-9a30-56ae3bdc6ab9.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Adventure",
+        "First-person",
+        "3D",
+        "Horror"
+      ],
+      "Companies": "Entalto Publishing, Maboroshi Artworks",
+      "Languages": "ENG/MULTI3",
+      "Original Size": "2.8 GB",
+      "Repack Size": "2 GB"
+    },
+    "createdAt": 1797379200000
+  },
+  "silent-still-3/": {
+    "title": "Silent Still 3",
+    "image": "https://i2.imageban.ru/out/2026/12/16/b705a34425dfcc65bbe4d2a207da54f2.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/9e/b6/9eb6bc05-9c9f-48f4-a147-45e3e19c9eb9.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e3/f0/e3f058b3-c24c-4a50-bfd4-945938454cc2.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/d7/f0/d7f0f9d1-852d-4a65-8202-02665354cc16.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ef/23/ef238f7c-8777-44bb-afa1-bc32dfd31ca3.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/34/06/34060140-4499-4c93-93b2-2780b30e26fa.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/d8/68/d868d9b1-f837-4ed0-b975-0de7b4151e5c.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Exploration",
+        "First-person",
+        "3D",
+        "Horror"
+      ],
+      "Companies": "Neuroticfly Games, Solitary Studios",
+      "Language": "ENG",
+      "Original Size": "9.4 GB",
+      "Repack Size": "4 GB"
+    },
+    "createdAt": 1797379200000
+  },
+  "rayman-origins-enhanced-edition/": {
+    "title": "Rayman Origins: Enhanced Edition",
+    "image": "https://i4.imageban.ru/out/2026/12/17/c6377b62365db9b26bea659e9c1f675b.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/d2/73/d2735991-b3ec-4253-82b8-9b4e9baa5fde.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/1e/e9/1ee9ff59-f10d-4538-8e45-4e61c31891c2.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/84/2c/842cec64-d970-4c3a-843b-6c59c0a3a879.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/2c/04/2c04d6aa-5d4c-462d-bf34-c4db29ac6bdf.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ec/63/ec630910-44f5-42c9-9836-99987772ae72.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/d7/46/d746a462-61bd-4d26-8ad4-4b0fd6c1b42a.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Arcade",
+        "Jump and run",
+        "Side"
+      ],
+      "Company": "Ubisoft Entertainment",
+      "Languages": "RUS/ENG/MULTI12",
+      "Original Size": "7 GB",
+      "Repack Size": "3.5 GB"
+    },
+    "createdAt": 1797465600000
   }
 }
