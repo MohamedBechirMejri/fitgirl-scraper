@@ -186013,5 +186013,30 @@
       "Repack Size": "3.5 GB"
     },
     "createdAt": 1797465600000
+  },
+  "golden-swirl/": {
+    "title": "Golden Swirl + Bonus OST",
+    "image": "https://i7.imageban.ru/out/2026/12/17/d2193470bd55da06afcd609b6ec6c5ee.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/b2/e1/b2e14816-c7be-4c2b-8573-726de9e6a577.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/01/a1/01a18840-fdc6-4da7-9867-70411a516f47.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e1/e1/e1e1ca56-bcb9-40f9-9167-03276fcb2d03.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ad/b7/adb7729b-84ea-4125-8802-624fec94c25e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/88/7f/887f3d51-a93b-4ab1-9b61-b39f2b5a2555.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/2f/ac/2facd4f8-c1d2-4a09-b938-81d5fb766725.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Action",
+        "Deck-building",
+        "Isometric",
+        "2D"
+      ],
+      "Companies": "Infini Fun, Snako Production",
+      "Languages": "RUS/ENG/MULTI10",
+      "Original Size": "3.2 GB",
+      "Repack Size": "732 MB"
+    },
+    "createdAt": 1797552000000
   }
 }
