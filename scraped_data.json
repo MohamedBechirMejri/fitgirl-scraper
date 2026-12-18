@@ -186086,5 +186086,30 @@
       "Repack Size": "546 MB"
     },
     "createdAt": 1797552000000
+  },
+  "jyoka-castle-town/": {
+    "title": "Jyoka: Castle Town",
+    "image": "https://i8.imageban.ru/out/2026/12/18/d025f05021917dcfd7411185bc7d4ac2.jpg",
+    "previewImages": [
+      "http://s01.riotpixels.net/data/97/4b/974ba913-833a-4e17-a0e3-72c64ce9d39a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/31/79/3179aca2-aebc-4718-bfad-097e25f7e065.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/80/82/80825a25-4196-405a-a1fc-5b5b950da9f6.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/67/58/6758fb90-fea1-4bee-8c17-4aabb67574d7.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/5a/87/5a873ece-3178-474b-97ee-10b226061cd3.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/9c/7c/9c7c3f61-ee6d-4b8a-a02c-1537e6b12bb1.jpg.240p.jpg"
+    ],
+    "info": {
+      "genres": [
+        "Managerial",
+        "Strategy",
+        "Top-down",
+        "3D"
+      ],
+      "Company": "sfvsoft",
+      "Languages": "RUS/ENG/MULTI6",
+      "Original Size": "4.1 GB",
+      "Repack Size": "2.3 GB"
+    },
+    "createdAt": 1797638400000
   }
 }
